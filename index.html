@@ -4,31 +4,41 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Flick Rally</title>
-<meta name="description" content="Flick Rally - an endless vertical rally game. Drag behind your car to steer.">
-<style>
-:root{--bg:#f3ead8;--ink:#2a2420;--accent:#d9502b;--muted:#7a6e62}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-.wrap{max-width:720px;margin:0 auto;padding:64px 24px}
-h1{font-size:clamp(3rem,10vw,5.5rem);line-height:1;margin:0 0 12px;letter-spacing:-.03em;font-weight:900}
-h1 span{color:var(--accent)}
-.tag{font-size:1.25rem;color:var(--muted);margin:0 0 40px}
-.road{height:10px;background:repeating-linear-gradient(90deg,var(--ink) 0 40px,transparent 40px 70px);margin:0 0 48px;opacity:.8}
-h2{font-size:1.4rem;margin:48px 0 8px}
-.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:700}
-a{color:var(--accent)}
-footer{margin-top:72px;font-size:.9rem;color:var(--muted)}
-</style>
+<link rel="icon" href="/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<main class="wrap">
-<h1>Flick<span>Rally</span></h1>
-<p class="tag">An endless rally game for your phone. Drag behind the car to steer, kick up the dust, and see how far you can go.</p>
-<div class="road"></div>
-<a class="btn" href="#">Coming soon to the App Store</a>
-<h2 id="support">Support</h2>
-<p>Questions, bugs or feedback? Email <a href="mailto:flickrally06@gmail.com">flickrally06@gmail.com</a>.</p>
-<footer>&copy; 2026 Flick Rally</footer>
+<header class="hdr "><a class="brand" href="/"><img src="/assets/logo.png" alt="">Flick Rally</a>
+<nav><a href="/" class="on" aria-current="page">Home</a><a href="/privacy-policy/" >Privacy Policy</a><a href="/support/" >Support</a></nav></header>
+<section class="hero"><h1>Flick Rally</h1><a class="down" href="#content" aria-label="Scroll down"><svg viewBox="0 0 24 24" width="32" height="32"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></a></section>
+<main id="content">
+<h2 class="big">Drift. Flick. Survive.</h2>
+<p>Flick Rally is a one-finger rally game for your phone. Drag behind your car to drive, throw it sideways through hairpins and see how far down the endless road you can go.</p>
+<h2>Features</h2>
+<ul>
+<li>One finger – drag behind the car to drive.</li>
+<li>Endless road – how far can you go?</li>
+<li>11 countries – snow, gravel, mud and tarmac.</li>
+<li>Night stages – just you and your headlights.</li>
+<li>Super specials – Monaco after dark.</li>
+<li>27 cars to collect – classics to modern hybrids.</li>
+</ul>
+<p class="cta">Coming soon to iPhone and Android.</p>
+<div class="grid">
+<img src="/assets/one-finger.png" alt="One finger – drag behind the car to drive" loading="lazy">
+<img src="/assets/11-countries.png" alt="11 countries – snow, gravel, mud and tarmac" loading="lazy">
+<img src="/assets/night-stages.png" alt="Night stages – just you and your headlights" loading="lazy">
+</div>
+<div class="video"><iframe src="https://drive.google.com/file/d/1-__ZuW5s31_nherfZUHqtHMu87XTTAuC/preview" allow="autoplay; fullscreen" allowfullscreen title="Flick Rally trailer"></iframe></div>
+<div class="grid">
+<img src="/assets/super-specials.png" alt="Super specials – Monaco after dark" loading="lazy">
+<img src="/assets/27-cars.png" alt="27 cars to collect – classics to modern hybrids" loading="lazy">
+<img src="/assets/endless-road.png" alt="Endless road – how far can you go?" loading="lazy">
+</div>
 </main>
+<footer>&copy; 2026 Flick Rally</footer>
+<script>const h=document.querySelector(".hdr");const f=()=>h.classList.toggle("solid",scrollY>10);addEventListener("scroll",f);f();</script>
 </body>
 </html>
